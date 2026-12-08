@@ -1,0 +1,1 @@
+print("meri duniya")
