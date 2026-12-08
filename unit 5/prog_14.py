@@ -1,0 +1,4 @@
+# CHEAK KARO KI EK SET DUSARE SET KA SUB SET HAI KI NI
+s1 = {10,20,30}
+s2 = {11,12,30,31}
+print(s1.issubset(s2))

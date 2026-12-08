@@ -1,0 +1,15 @@
+# w..A.P TO CRATE A DISANRU AND 4 FRIND THIER FOVERTI LANGUGE THIER UNIQUE NAME
+d = {}
+name = input("enter frind name = ")
+lanu = input("enter languge nme = ")
+d.update({name:lanu})
+name = input("enter frind name = ")
+lanu = input("enter languge nme = ")
+d.update({name:lanu})
+name = input("enter frind name = ")
+lanu = input("enter languge nme = ")
+d.update({name:lanu})
+name = input("enter frind name = ")
+lanu = input("enter languge nme = ")
+d.update({name:lanu})
+print(d)
