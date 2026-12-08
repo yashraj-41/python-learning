@@ -1,0 +1,17 @@
+# W.A.P TO USER SE LEKAR SEVEN FURITES 
+furites = []
+f1=input("enter youer furites = ")
+furites.append(f1)
+f2=input("enter youre furite = ")
+furites.append(f2)
+f3=input("enter youre furite = ")
+furites.append(f3)
+f4=input("enter youre furite = ")
+furites.append(f4)
+f5=input("enter youre furite = ")
+furites.append(f5)
+f6=input("enter yure furite = ")
+furites.append(f6)
+f7=input("enter youre furite = ")
+furites.append(f7)
+print(furites)

@@ -1,0 +1,18 @@
+#W.A.P TO DISPAL STUDENT MARKES AND THIER ARE COECT FROM
+markes = []
+f1=int(input("enter student markes = "))
+markes.append(f1)
+f2=int(input("enter student markes = "))
+markes.append(f2)
+f3=int(input("enter student markes = "))
+markes.append(f3)
+f4=int(input("enter student markes = "))
+markes.append(f4)
+f5=int(input("enter student markes = "))
+markes.append(f5)
+f6=int(input("enter student markes = "))
+markes.append(f6)
+f7=int(input("enter student markes = "))
+markes.append(f7)
+markes.sort()
+print(markes)
